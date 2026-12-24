@@ -5,9 +5,9 @@ A console-based calculator developed in **C (C11)** for a programming mini-proje
 ## Features
 - Addition, subtraction, multiplication, and division using decimal numbers.
 - Modulus using integer operands.
-- Repeats the menu until the user selects **Exit**.
-- Handles invalid menu selections and prevents division/modulus by zero.
-- Uses small functions to keep the implementation readable.
+- Repeats the menu with a **do-while loop** until the user selects **Exit**.
+- Validates complete input lines, rejects malformed values, and prevents division/modulus by zero.
+- Uses small functions to keep the implementation readable, plus range checks for integer modulus edge cases.
 
 ## Project structure
 ```text
@@ -57,5 +57,5 @@ Result: 20.00
 ## Academic note
 This is an educational mini-project. The modulus operation accepts integers because C's `%` operator is defined for integer operands. The program reports invalid numeric input and exits safely.
 
-## License
+## Output examples\n\nThe `screenshots/` folder contains illustrative terminal-style SVG examples of a normal calculation and error handling. They are visual examples, not captured screenshots from a live terminal.\n\n## License
 Released under the MIT License. See [LICENSE](LICENSE).
