@@ -19,7 +19,8 @@ menu-driven-calculator/
 └── screenshots/
     ├── calculator-demo.svg
     ├── calculator-error-handling.svg
-    └── terminal-output-gallery.svg
+    ├── terminal-output-gallery.svg
+    └── terminal-output-showcase.svg
 ```
 
 ## Requirements
@@ -55,8 +56,8 @@ Enter two numbers: 12.5 7.5
 Result: 20.00
 ```
 
-## Terminal output screenshots
-The `screenshots/terminal-output-gallery.svg` file contains a gallery made from terminal screenshots supplied for this project, showing addition, subtraction, modulus, division, and invalid menu-choice handling.
+## Terminal output showcase
+Open [terminal-output-showcase.svg](screenshots/terminal-output-showcase.svg) for a redesigned visual summary of the five sample results shared for this project. It is an SVG recreation based on the supplied output values, not a raw capture of the original terminal screenshots.
 
 ## Academic note
 This is an educational mini-project. The modulus operation accepts integers because C's `%` operator is defined for integer operands. The program reports invalid numeric input and exits safely.
