@@ -18,7 +18,8 @@ menu-driven-calculator/
 ├── src/calculator.c
 └── screenshots/
     ├── calculator-demo.svg
-    └── calculator-error-handling.svg
+    ├── calculator-error-handling.svg
+    └── terminal-output-gallery.svg
 ```
 
 ## Requirements
@@ -34,9 +35,9 @@ gcc -std=c11 -Wall -Wextra -Wpedantic src/calculator.c -o calculator
 ```
 
 Windows (MinGW-w64):
-```bash
+```powershell
 gcc -std=c11 -Wall -Wextra -Wpedantic src/calculator.c -o calculator.exe
-calculator.exe
+.\calculator.exe
 ```
 
 ## Example session
@@ -54,8 +55,11 @@ Enter two numbers: 12.5 7.5
 Result: 20.00
 ```
 
+## Terminal output screenshots
+The `screenshots/terminal-output-gallery.svg` file contains a gallery made from terminal screenshots supplied for this project, showing addition, subtraction, modulus, division, and invalid menu-choice handling.
+
 ## Academic note
 This is an educational mini-project. The modulus operation accepts integers because C's `%` operator is defined for integer operands. The program reports invalid numeric input and exits safely.
 
-## Output examples\n\nThe `screenshots/` folder contains illustrative terminal-style SVG examples of a normal calculation and error handling. They are visual examples, not captured screenshots from a live terminal.\n\n## License
+## License
 Released under the MIT License. See [LICENSE](LICENSE).
